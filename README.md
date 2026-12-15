@@ -137,3 +137,7 @@ python3 -m venv .venv
 • [Official Taxi Zone shapefile](https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip)
 
 Built by [Sidd Chauhan](https://siddchauhan.vercel.app) as evidence for AI Solutions Engineer, Forward Deployed Engineer, data-product, and operations-analytics roles.
+
+## Stakeholder pilot and handoff
+
+[Read the pilot protocol, acceptance criteria and evidence boundaries](PILOT-AND-HANDOFF.md). This is a portfolio prototype; organizational adoption and impact require an external pilot.
